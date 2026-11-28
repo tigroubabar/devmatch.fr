@@ -1,15 +1,15 @@
 :root {
   color-scheme: dark;
-  --bg: #4c2416;
-  --surface: #4c2416;
-  --surface-soft: #4c2416;
-  --surface-strong: #4c2416;
-  --ink: #eeebc2;
-  --ink-soft: #eeebc2;
-  --muted: #ffb547;
-  --accent: #ffb547;
-  --accent-soft: #eeebc2;
-  --border: #ffb547;
+  --bg: #484349;
+  --surface: #484349;
+  --surface-soft: #484349;
+  --surface-strong: #484349;
+  --ink: #F7F0F0;
+  --ink-soft: #F7F0F0;
+  --muted: #8af3ff;
+  --accent: #8af3ff;
+  --accent-soft: #F7F0F0;
+  --border: #8af3ff;
   --shadow: none;
   --radius: 25px;
   --radius-sm: 25px;
