@@ -1,15 +1,18 @@
 :root {
   color-scheme: dark;
-  --bg: #484349;
-  --surface: #484349;
-  --surface-soft: #484349;
-  --surface-strong: #484349;
-  --ink: #F7F0F0;
-  --ink-soft: #F7F0F0;
-  --muted: #8af3ff;
-  --accent: #8af3ff;
-  --accent-soft: #F7F0F0;
-  --border: #8af3ff;
+  --graphite: #25272E;
+  --blue: #3D70D6;
+  --snow: #F7F9FC;
+  --bg: var(--graphite);
+  --surface: var(--graphite);
+  --surface-soft: var(--graphite);
+  --surface-strong: var(--graphite);
+  --ink: var(--snow);
+  --ink-soft: var(--snow);
+  --muted: var(--snow);
+  --accent: var(--blue);
+  --accent-soft: var(--snow);
+  --border: var(--blue);
   --shadow: none;
   --radius: 25px;
   --radius-sm: 25px;
@@ -50,8 +53,8 @@ body {
   margin: 0;
   min-height: 100vh;
   color: var(--ink);
-  background: radial-gradient(circle at top left, rgba(255,181,71, 0.08), transparent 45%),
-    linear-gradient(180deg, #4c2416 0%, #4c2416 100%);
+  background: radial-gradient(circle at top left, var(--blue), transparent 45%),
+    linear-gradient(180deg, var(--graphite) 0%, var(--graphite) 100%);
 }
 
 img,
@@ -77,7 +80,7 @@ button {
 }
 
 ::selection {
-  background: rgba(255,181,71, 0.3);
+  background: var(--blue);
 }
 
 #sidebar {
@@ -86,9 +89,9 @@ button {
   left: 0;
   width: 240px;
   height: 100vh;
-  background: rgba(76,36,22, 0.95);
+  background: var(--graphite);
   border-right: 0px solid var(--border);
-  box-shadow: 10px 0 40px rgba(76,36,22, 0.3);
+  box-shadow: 10px 0 40px var(--graphite);
   overflow-y: auto;
   padding: 28px 20px;
   z-index: 1000;
@@ -161,7 +164,7 @@ button {
 
 #sidebar .nav-links a:hover,
 #sidebar .nav-links a.active {
-  background: rgba(255,181,71, 0.2);
+  background: var(--blue);
   color: var(--accent);
 }
 
@@ -197,8 +200,8 @@ button {
   display: flex;
   align-items: center;
   padding-top: 0;
-  background: linear-gradient(130deg, rgba(255,181,71, 0.1), transparent 52%),
-    radial-gradient(circle at 20% 20%, rgba(76,36,22, 0.5), transparent 25%);
+  background: linear-gradient(130deg, var(--blue), transparent 52%),
+    radial-gradient(circle at 20% 20%, var(--graphite), transparent 25%);
   
 }
 
@@ -251,20 +254,20 @@ button {
 
 .btn-primary {
   background: var(--accent);
-  color: #eeebc2;
-  box-shadow: 0 16px 35px rgba(255,181,71, 0.2);
+  color: var(--snow);
+  box-shadow: 0 16px 35px var(--blue);
 }
 
 .btn-ghost {
   background: var(--accent);
-  color: #eeebc2;
-  box-shadow: 0 16px 35px rgba(255,181,71, 0.2);
+  color: var(--snow);
+  box-shadow: 0 16px 35px var(--blue);
 }
 
 .btn-blurple {
   background: var(--accent);
-  color: #eeebc2;
-  box-shadow: 0 16px 35px rgba(255,181,71, 0.2);
+  color: var(--snow);
+  box-shadow: 0 16px 35px var(--blue);
 }
 
 .section-tight {
@@ -320,7 +323,7 @@ button {
   border-radius: 18px;
   display: grid;
   place-items: center;
-  color: #eeebc2;
+  color: var(--snow);
   font-weight: 700;
   font-size: 1.15rem;
 }
@@ -441,18 +444,18 @@ button {
 }
 
 .tag-lang {
-  background: rgba(255,181,71, 0.2);
-  color: #eeebc2;
+  background: var(--blue);
+  color: var(--snow);
 }
 
 .tag-open-source {
-  background: rgba(255,181,71, 0.2);
-  color: #ffb547;
+  background: var(--blue);
+  color: var(--snow);
 }
 
 .tag-diff-stars {
-  background: rgba(255,181,71, 0.2);
-  color: #ffb547;
+  background: var(--blue);
+  color: var(--snow);
 }
 
 .project-card .meta {
@@ -507,7 +510,7 @@ button {
 }
 
 .project-details-modal::backdrop {
-  background: rgba(76,36,22, 0.68);
+  background: var(--graphite);
 }
 
 .project-details-content {
@@ -569,7 +572,7 @@ button {
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #ffb547, #ffb547);
+  background: linear-gradient(135deg, var(--blue), var(--blue));
 }
 
 .channels {
@@ -622,8 +625,8 @@ button {
   width: 38px;
   height: 38px;
   border-radius: 7px;
-  background: rgba(255,181,71, 0.2);
-  color: #eeebc2;
+  background: var(--blue);
+  color: var(--snow);
   display: grid;
   place-items: center;
   font-weight: 700;
@@ -674,9 +677,9 @@ button {
 }
 
 .cta-block {
-  background: linear-gradient(135deg, rgba(255,181,71, 0.25), rgba(255,181,71, 0.25));
+  background: linear-gradient(135deg, var(--blue), var(--blue));
   border-radius: 14px;
-  color: #eeebc2;
+  color: var(--snow);
   padding: 42px 40px;
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
@@ -692,7 +695,7 @@ button {
 
 .cta-content p {
   max-width: 520px;
-  color: rgba(238,235,194, 0.8);
+  color: var(--snow);
   line-height: 1.8;
   margin: 22px 0 0;
 }
@@ -712,7 +715,7 @@ button {
 
 .footer {
   padding: 80px 0 60px;
-  background: #4c2416;
+  background: var(--graphite);
 }
 
 .footer-grid {
@@ -747,7 +750,7 @@ button {
 }
 .discord-fab:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 36px rgba(76,36,22, 0.4);
+  box-shadow: 0 16px 36px var(--graphite);
 }
 .discord-fab img {
   width: 100%;
@@ -823,7 +826,7 @@ button {
   cursor: pointer;
   border: none;
   font: inherit;
-  background-color: #ffb547;
+  background-color: var(--blue);
   padding-top: 10px;
   padding-bottom: 10px;
 }
@@ -840,10 +843,10 @@ button {
   width: 44px;
   height: 44px;
   padding: 0;
-  border: 2px solid #ffb547;
+  border: 2px solid var(--blue);
   border-radius: 50%;
   overflow: hidden;
-  background: #4c2416;
+  background: var(--graphite);
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -873,14 +876,14 @@ button {
   padding: 14px;
   border: 1px solid var(--accent);
   border-radius: 7px;
-  background: #4c2416;
-  box-shadow: 0 12px 32px rgba(76,36,22, 0.35);
+  background: var(--graphite);
+  box-shadow: 0 12px 32px var(--graphite);
 }
 
 .profile-name {
   margin: 0 0 12px;
   overflow: hidden;
-  color: #eeebc2;
+  color: var(--snow);
   font-weight: 700;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -891,8 +894,8 @@ button {
   padding: 10px 12px;
   border: 0;
   border-radius: 4px;
-  background: rgba(238,235,194, 0.08);
-  color: #eeebc2;
+  background: var(--blue);
+  color: var(--snow);
   cursor: pointer;
   font: inherit;
   text-align: left;
@@ -900,7 +903,7 @@ button {
 }
 
 .profile-menu-action:hover {
-  background: rgba(238,235,194, 0.14);
+  background: var(--blue);
 }
 
 #warning {
@@ -910,11 +913,11 @@ button {
   display: flex;
   align-items: center;
   gap: 12px;
-  background-color: #4c2416;
-  color: #eeebc2;
+  background-color: var(--graphite);
+  color: var(--snow);
   padding: 10px;
   border-radius: 5px;
-  border: #ffb547 solid 2px;
+  border: var(--blue) solid 2px;
   max-width: 190px;
   margin-bottom: 10px;
 }
@@ -1477,10 +1480,10 @@ button:not(.profile-btn) {
   gap: 8px;
   min-height: 40px;
   padding: 7px 12px;
-  border: 1px solid #5865f2;
+  border: 1px solid var(--blue);
   border-radius: 6px;
-  background: #5865f2;
-  color: #ffffff;
+  background: var(--blue);
+  color: var(--snow);
   font-size: 0.9rem;
   font-weight: 700;
   box-shadow: none;
@@ -1497,9 +1500,9 @@ button:not(.profile-btn) {
 
 #loginBtn:hover {
   transform: none;
-  background: #5865f2;
-  border-color: #5865f2;
-  color: #ffffff;
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--snow);
   box-shadow: none;
 }
 
@@ -1521,7 +1524,7 @@ button:not(.profile-btn) {
   gap: 16px;
   padding: 3px 12px;
   border-bottom: 0px solid var(--accent);
-  background: #4c2416;
+  background: var(--graphite);
   overflow-x: auto;
   overflow-y: hidden;
   scrollbar-width: none;
