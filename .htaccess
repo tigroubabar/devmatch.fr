@@ -4,6 +4,8 @@ Options -Indexes
 # Bloquer l'accès aux fichiers et dossiers cachés (.git, .htaccess, etc.)
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # Laisser passer /.well-known/ (renouvellement du certificat HTTPS, validations de domaine)
+  RewriteRule ^\.well-known/ - [L]
   RewriteRule (^|/)\. - [F]
 
   # Forcer HTTPS
