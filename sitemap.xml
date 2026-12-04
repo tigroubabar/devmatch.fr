@@ -4,12 +4,15 @@
         <loc>https://devmatch.fr/</loc>
     </url>
     <url>
+        <loc>https://devmatch.fr/profils/</loc>
+    </url>
+    <url>
+        <loc>https://devmatch.fr/profils/tigroubabar/</loc>
+    </url>
+    <url>
         <loc>https://devmatch.fr/mentions-legales/</loc>
     </url>
     <url>
         <loc>https://devmatch.fr/confidentialite/</loc>
-    </url>
-    <url>
-        <loc>https://devmatch.fr/discord/</loc>
     </url>
 </urlset>

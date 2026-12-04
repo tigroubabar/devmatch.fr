@@ -72,7 +72,10 @@
         setMenuOpen(false);
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         navAnchors.forEach((anchor) => anchor.classList.toggle('active', anchor === link));
-        window.setTimeout(() => target.setAttribute('tabindex', '-1') && target.focus(), 400);
+        window.setTimeout(() => {
+          target.setAttribute('tabindex', '-1');
+          target.focus({ preventScroll: true });
+        }, 400);
       });
     });
 
@@ -89,15 +92,6 @@
       });
     }
   }
-
-  function wasPopupDismissed() {
-    try {
-      return window.sessionStorage.getItem(POPUP_STORAGE_KEY) === 'true';
-    } catch (error) {
-      return false;
-    }
-  }
-
 
   function isInternalPageLink(link) {
     if (link.target === '_blank' || link.hasAttribute('download')) return false;
